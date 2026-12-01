@@ -43,7 +43,7 @@ jobs:
         run: npm ci
 
       - name: Restore last valid INDEC snapshots
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: apps/web/public/data/indec/
           key: indec-snapshots-v1-${{ github.run_id }}-${{ github.run_attempt }}
