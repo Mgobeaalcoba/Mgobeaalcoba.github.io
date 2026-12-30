@@ -373,18 +373,6 @@ export default function ConsultingPageClient() {
               </div>
               <ArrowUpRight />
             </Link>
-            <Link href={localizePath("/agenthub/", lang)}>
-              <span>03</span>
-              <div>
-                <h3>AgentHub</h3>
-                <p>
-                  {es
-                    ? "Explorá agentes, capacidades y flujos."
-                    : "Explore agents, capabilities and workflows."}
-                </p>
-              </div>
-              <ArrowUpRight />
-            </Link>
           </div>
         </section>
 

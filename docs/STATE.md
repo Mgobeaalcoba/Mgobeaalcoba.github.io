@@ -1,5 +1,7 @@
 # Repository state
 
+2026-12-30 · Claude. AgentHub's server (agents.mgatc.com) was destroyed. Its links were removed from navigation, footer, home and sitemap; the `/agenthub/` and `/en/agenthub/` pages still exist and point to that server, pending the owner's decision.
+
 Updated: 2026-11-07 · Codex.
 
 MGA Studio is implemented across the main site's route families in `apps/web/`, with the owner's approved softer light/dark palettes. Branch: `codex/mga-studio-rebrand`, tracking `origin/codex/mga-studio-rebrand`. [ADR 0005](decisions/0005-studio-sitewide-themes.md) updates the palette and scope of [ADR 0004](decisions/0004-studio-rebrand.md); [coverage and maintenance](product/studio-design-system.md) records the page families. The original [benchmark](product/reports/Rebranding%20de%20consultor%C3%ADa%20MGA.md) remains available.

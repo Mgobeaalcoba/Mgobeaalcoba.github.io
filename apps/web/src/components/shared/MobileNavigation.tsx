@@ -10,7 +10,6 @@ import {
   MessageSquareText,
   BookOpen,
   Wrench,
-  Bot,
   UserRound,
   Route,
   Search,
@@ -39,7 +38,6 @@ const DESTINATIONS = [
     icon: BookOpen,
   },
   { href: "/recursos/", es: "Herramientas", en: "Tools", icon: Wrench },
-  { href: "/agenthub/", es: "AgentHub", en: "AgentHub", icon: Bot },
   {
     href: "/servicios/",
     es: "Servicios a demanda",

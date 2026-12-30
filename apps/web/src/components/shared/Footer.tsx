@@ -56,7 +56,6 @@ export default function Footer() {
             <Link href="/recursos/">
               {es ? "Herramientas abiertas" : "Open tools"}
             </Link>
-            <Link href={localizePath("/agenthub/", lang)}>AgentHub</Link>
             <Link href={localizePath("/servicios/", lang)}>
               {es ? "Servicios a demanda" : "On-demand services"}
             </Link>

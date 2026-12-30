@@ -31,3 +31,9 @@ Closed with passing full repository checks and a final static smoke check. Verif
 ## 2026-11-07 · Codex · Owner-authorized commit and push
 
 Confirmed the two rebrand commits, reran repository doctor, tracked-source secret scanning and whitespace checks, and pushed `codex/mga-studio-rebrand` to origin with upstream tracking. Git confirmed creation of the remote branch at `d79e112f`. Updated continuity documentation for the handoff. Unrelated working-tree changes remain excluded; no merge or production deployment was performed.
+
+## 2026-12-30 · Claude · Remove AgentHub links
+
+Removed AgentHub from desktop and mobile navigation, footer, home cards and sitemap (mobile tab bar now four columns). `apps/web` built with placeholder Supabase variables; the `neil` build in the full check failed in the agent sandbox and that app was not touched. `/agenthub/` pages kept.
+
+Same day: Next.js and `eslint-config-next` moved to 16.5.3 and `npm audit fix` applied to clear the CI audit gate (no high or critical left; two moderate `postcss-selector-parser` findings remain because the only fix is a breaking change). `npm run check` passed with placeholder Supabase variables. The `agents` DNS record in Cloudflare was deleted.
