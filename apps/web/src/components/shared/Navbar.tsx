@@ -32,15 +32,6 @@ const EXPLORE = [
     },
   },
   {
-    href: "/agenthub/",
-    es: "AgentHub",
-    en: "AgentHub",
-    detail: {
-      es: "Agentes y flujos para explorar",
-      en: "Explore agents and workflows",
-    },
-  },
-  {
     href: "/servicios/",
     es: "Servicios a demanda",
     en: "On-demand services",
